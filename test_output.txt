@@ -1,0 +1,32 @@
+
+> radmir_selenium_assik3@1.0.0 report
+> mocha test --timeout 60000 --reporter mochawesome --reporter-options reportDir=report,reportFilename=test_report,inline=true,charts=true,json=false
+
+
+
+  Task 2 - Actions class
+    ✔ hover: shows user name under the picture (2593ms)
+    ✔ drag and drop: A and B change places (669ms)
+    ✔ right click: opens an alert (409ms)
+    ✔ keyboard and double click: types with SHIFT, then replaces the word (755ms)
+
+  Task 3 - Select class
+    ✔ dropdown: select by text, by value and by index (2853ms)
+    ✔ multiple select: select and deselect options (1087ms)
+    ✔ disabled option can not be selected (397ms)
+
+  Task 1 - Waits
+    ✔ without a wait the element is not found (2306ms)
+      waited 5076 ms
+    ✔ implicit wait: findElement waits for the new element (5417ms)
+    ✔ explicit wait: hidden element becomes visible (5396ms)
+    ✔ explicit wait: disabled input becomes enabled (3616ms)
+      number of checks: 11
+    ✔ fluent wait: checks every 500 ms and ignores NoSuchElementError (5598ms)
+    ✔ fluent wait: gives my error message when time is over (2333ms)
+
+
+  13 passing (34s)
+
+[mochawesome] Report HTML saved to report/test_report.html
+

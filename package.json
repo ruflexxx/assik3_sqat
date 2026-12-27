@@ -1,0 +1,16 @@
+{
+  "name": "radmir_selenium_assik3",
+  "version": "1.0.0",
+  "description": "Assignment 3 - Advanced Selenium WebDriver",
+  "scripts": {
+    "test": "mocha test --timeout 60000",
+    "report": "mocha test --timeout 60000 --reporter mochawesome --reporter-options reportDir=report,reportFilename=test_report,inline=true,charts=true,json=false"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "mocha": "^12.0.3",
+    "mochawesome": "^8.1.1",
+    "selenium-webdriver": "^4.55.0"
+  }
+}
